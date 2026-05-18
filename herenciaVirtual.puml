@@ -1,0 +1,29 @@
+@startuml
+interface A {
+  + mensaje() : void
+}
+
+interface B {
+  + mensaje() : void
+}
+
+interface C {
+  + mensaje() : void
+}
+
+class D {
+  + mensaje() : void
+}
+
+A <|-- B
+A <|-- C
+B <|.. D
+C <|.. D
+
+note bottom of D
+  Java obliga a sobreescribir mensaje()
+  y elegir: B.super.mensaje()
+  o C.super.mensaje()
+end note
+
+@enduml

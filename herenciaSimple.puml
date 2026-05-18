@@ -1,0 +1,16 @@
+@startuml
+class Animal {
+  - nombre : String
+  + Animal(nombre : String)
+  + comer() : void
+  + dormir() : void
+}
+
+class Perro {
+  - raza : String
+  + Perro(nombre : String, raza : String)
+  + ladrar() : void
+}
+
+Animal <|-- Perro
+@enduml

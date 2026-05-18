@@ -1,0 +1,21 @@
+@startuml
+
+class Figura {
+  + calcularArea() : double
+  + dibujar() : void
+}
+
+class Circulo {
+  - radio : double
+  + Circulo(radio : double)
+  + calcularArea() : double
+}
+
+Figura <|-- Circulo
+
+note on link
+  sobrescribe calcularArea()
+  hereda dibujar() sin cambios
+end note
+
+@enduml

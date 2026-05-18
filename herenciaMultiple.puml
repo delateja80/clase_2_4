@@ -1,0 +1,19 @@
+@startuml
+
+interface Volador {
+  + volar() : void
+}
+
+interface Nadador {
+  + nadar() : void
+}
+
+class Pato {
+  + volar() : void
+  + nadar() : void
+  + graznar() : void
+}
+
+Volador ..|>Pato
+Nadador ..|> Pato
+@enduml 
